@@ -1,0 +1,146 @@
+/* ========== Layout ========== */
+.viewer-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ========== Left Panel (Company List) ========== */
+.company-list {
+  width: 25%;
+  background-color: #1e272e;
+  color: white;
+  padding: 24px;
+  overflow-y: auto;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+}
+
+.company-list .section-title {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #00cec9;
+  text-transform: uppercase;
+}
+
+.company-item {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background-color: #2f3640;
+  color: #dcdde1;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.company-item:hover {
+  background-color: #353b48;
+}
+
+.company-item.selected {
+  background-color: #00cec9;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* ========== Right Panel (Certificates) ========== */
+.certificate-list {
+  width: 70%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Certificate Header */
+.cert-header {
+  padding: 12px 18px;
+  border-left: 5px solid transparent; /* Matches .cert-bar */
+}
+
+.cert-bar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Certificate Bars */
+.cert-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+  padding: 12px 18px;
+  border-left: 5px solid #00b894;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: background-color 0.2s ease;
+}
+
+.cert-bar:hover {
+  background-color: #f1f2f6;
+}
+
+.cert-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.cert-checkbox {
+  transform: scale(1.2);
+  margin-right: 8px;
+}
+
+.cert-bar-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn-add {
+  background-color: #0984e3;
+}
+.btn-add:hover {
+  background-color: #0765b6;
+}
+
+.btn-modify {
+  background-color: #fdcb6e;
+  color: #2d3436;
+}
+.btn-modify:hover {
+  background-color: #f1b12d;
+}
+
+.btn-delete {
+  background-color: #d63031;
+}
+.btn-delete:hover {
+  background-color: #b92d2d;
+}
+
+.btn-print {
+  background-color: #00cec9;
+}
+.btn-print:hover {
+  background-color: #00b6af;
+}
+
+/* Placeholder */
+.placeholder-text {
+  color: #888;
+  font-style: italic;
+  padding: 20px;
+}
