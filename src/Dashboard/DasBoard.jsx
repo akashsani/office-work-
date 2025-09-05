@@ -10,7 +10,7 @@ const Dashboard = () => {
       <div className="overlay">
         <header className="company-header">
           <img src="" alt="Company Banner" className="company-banner" />
-          <h1 className="company-name">Your Company Name</h1>
+          <h1 className="company-name">Welcome To Cranesoul Enginnering PVT. LTD.</h1>
           <p className="company-tagline">Innovate • Connect • Grow</p>
         </header>
 
